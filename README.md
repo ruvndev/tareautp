@@ -13,15 +13,3 @@ Bot de demostración construido con WhatsApp Cloud API y Vercel Functions.
 
 - Salud: `/api`
 - Webhook: `/api/webhook`
-
-## Despliegue
-
-1. Sube estos archivos a un repositorio de GitHub.
-2. Importa el repositorio en Vercel.
-3. Configura las variables de entorno.
-4. Despliega.
-5. En Meta configura como callback: `https://TU-PROYECTO.vercel.app/api/webhook`.
-6. Usa el mismo valor de `VERIFY_TOKEN` y suscríbete al campo `messages`.
-7. Escribe `hola` al número de prueba.
-
-Nota: el token temporal de Meta caduca. Cuando ocurra, reemplázalo en Vercel y vuelve a desplegar.
